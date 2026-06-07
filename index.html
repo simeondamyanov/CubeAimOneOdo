@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bike ODO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🚴 Bike ODO</h1>
+
+<div class="card">
+    <h2>Общ пробег</h2>
+    <p id="odo">0 km</p>
+</div>
+
+<div class="card">
+    <input type="number" id="ride" placeholder="Км от карането">
+    <button onclick="addRide()">Добави</button>
+</div>
+
+<div class="card">
+    <h2>История</h2>
+    <ul id="history"></ul>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
